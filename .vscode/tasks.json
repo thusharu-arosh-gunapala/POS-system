@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Maven Build and Run",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"-U",
+				"clean",
+				"javafx:run"
+			],
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "none"
+		}
+	]
+}

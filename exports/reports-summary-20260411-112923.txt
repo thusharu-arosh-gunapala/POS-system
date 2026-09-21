@@ -1,0 +1,7 @@
+Total Sales: LKR 0.00
+Total Orders: 0
+Total Purchases: LKR 0.00
+Low Stock Items: 0
+Revenue: LKR 0.00
+Cost: LKR 0.00
+Gross Profit: LKR 0.00
